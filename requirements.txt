@@ -1,0 +1,36 @@
+# 核心依赖
+numpy>=1.24.0
+PyYAML>=6.0
+
+# 屏幕捕获
+mss>=9.0.0
+
+# AI检测 - YOLO26
+ultralytics>=8.3.0  # YOLO26支持
+
+# 图像处理
+opencv-python>=4.8.0
+
+# OCR识别
+paddleocr>=2.7.0
+# easyocr>=1.7.0  # 备选OCR引擎
+
+# 输入模拟
+pynput>=1.7.6
+
+# UI框架
+PyQt6>=6.6.0
+
+# 测试框架
+pytest>=7.4.0
+pytest-cov>=4.1.0
+hypothesis>=6.92.0  # 属性测试
+
+# 代码质量
+pylint>=3.0.0
+flake8>=6.1.0
+mypy>=1.7.0
+black>=23.12.0
+
+# 类型提示
+types-PyYAML>=6.0.0
