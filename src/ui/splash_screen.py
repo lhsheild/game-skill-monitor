@@ -44,20 +44,22 @@ class SplashScreen(QSplashScreen):
         title_font = QFont("Arial", 20, QFont.Weight.Bold)
         painter.setFont(title_font)
         painter.setPen(QColor(255, 255, 255))
+        title_rect = pixmap.rect().adjusted(0, 60, 0, 0)  # 从顶部60px开始
         painter.drawText(
-            pixmap.rect(),
+            title_rect,
             Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignTop,
-            "\n游戏技能监控宏工具"
+            "游戏技能监控宏工具"
         )
         
         # 副标题
         subtitle_font = QFont("Arial", 10)
         painter.setFont(subtitle_font)
         painter.setPen(QColor(200, 200, 200))
+        subtitle_rect = pixmap.rect().adjusted(0, 100, 0, 0)  # 从顶部100px开始
         painter.drawText(
-            pixmap.rect(),
+            subtitle_rect,
             Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignTop,
-            "\n\n\n基于 YOLO26 AI 检测"
+            "基于 YOLO26 AI 检测"
         )
         
         # 版本

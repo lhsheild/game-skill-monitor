@@ -1,18 +1,22 @@
 blink_detection_frames: 5
 buff_ocr_enabled: true
 capture_fps: 20
-capture_region: null
+capture_region:
+  height: 600
+  left: 0
+  top: 0
+  width: 800
 cd_recognition_method: mask
 delay_variance_ms: 10
 detection_confidence: 0.7
-evaluation_rate_hz: 20
+evaluation_rate_hz: 20.0
 game_window_title: 诛仙世界
 highlight_threshold: 150
 log_file: logs/macro.log
 log_level: INFO
 mask_threshold: 100
 max_action_delay_ms: 10
-max_cpu_percent: 15.0
+max_cpu_percent: 15
 max_memory_mb: 500
 memory_read_enabled: false
 memory_read_warning_shown: false

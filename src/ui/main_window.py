@@ -111,9 +111,20 @@ class MainWindow(QMainWindow):
         # 配置文件选择器
         layout.addWidget(QLabel("配置文件:"))
         self.profile_combo = QComboBox()
-        self.profile_combo.addItems(self.config_manager.list_profiles())
+        
+        # 获取配置文件列表
+        profiles = self.config_manager.list_profiles()
+        if not profiles:
+            # 如果没有配置文件，至少添加当前配置
+            profiles = [self.config_manager.current_profile]
+        
+        self.profile_combo.addItems(profiles)
         self.profile_combo.setCurrentText(self.config_manager.current_profile)
         self.profile_combo.currentTextChanged.connect(self._on_profile_changed)
+        
+        # 设置最小宽度，确保下拉列表可见
+        self.profile_combo.setMinimumWidth(150)
+        
         layout.addWidget(self.profile_combo)
         
         layout.addStretch()
