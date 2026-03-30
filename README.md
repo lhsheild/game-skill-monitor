@@ -84,7 +84,10 @@ python scripts/health_check.py
 
 ```bash
 # GUI模式（推荐）
-python run.py
+python main.py
+
+# 或使用启动脚本
+python scripts/run.py
 
 # 调试模式
 python main.py --debug
